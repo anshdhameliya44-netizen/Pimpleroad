@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes liquidA {
+  0% {
+    transform: translate(0px, 0px) scale(1) rotate(0deg);
+  }
+  33% {
+    transform: translate(45px, -35px) scale(1.12) rotate(12deg);
+  }
+  66% {
+    transform: translate(-30px, 25px) scale(0.95) rotate(-8deg);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes liquidB {
+  0% {
+    transform: translate(0px, 0px) scale(1) rotate(0deg);
+  }
+  33% {
+    transform: translate(-50px, 30px) scale(1.08) rotate(-14deg);
+  }
+  66% {
+    transform: translate(35px, -40px) scale(0.92) rotate(10deg);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes liquidC {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate(25px, 35px) scale(1.15);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-liquid-a {
+  animation: liquidA 14s ease-in-out infinite;
+}
+
+.animate-liquid-b {
+  animation: liquidB 18s ease-in-out infinite;
+}
+
+.animate-liquid-c {
+  animation: liquidC 12s ease-in-out infinite;
+}
